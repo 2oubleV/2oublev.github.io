@@ -1,5 +1,4 @@
-# Redirections
+# 2oublev.github.io
 
-The `creative-skills` repository is now [`skills`](https://github.com/2oubleV/skills). GitHub redirects the repository, but not its GitHub Pages addresses: this repository does it for them.
-
-`2oublev.github.io/creative-skills/...` goes to `2oublev.github.io/skills/...`. Each site has its page, and `404.html` handles every other address.
+- `skills/`: the creative sites, already built. Online: https://2oublev.github.io/skills/. Do not edit by hand: `sites/publier.sh`, in the source repository, replaces this folder.
+- `creative-skills/` and `404.html`: redirections from the old addresses, `2oublev.github.io/creative-skills/...`.
