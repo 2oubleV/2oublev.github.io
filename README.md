@@ -1,4 +1,5 @@
-# 2oublev.github.io
+# Redirections
 
-- `skills/`: the creative sites, already built. Online: https://2oublev.github.io/skills/. Do not edit by hand: `sites/publier.sh`, in the source repository, replaces this folder.
-- `creative-skills/` and `404.html`: redirections from the old addresses, `2oublev.github.io/creative-skills/...`.
+The creative sites now live in [creative-sites](https://github.com/2oubleV/creative-sites) and at https://2oublev.github.io/creative-sites/.
+
+This repository only sends their old addresses there: `2oublev.github.io/creative-skills/...` and `2oublev.github.io/skills/...`. Each site has its page, and `404.html` handles every other address.
