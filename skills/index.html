@@ -2,38 +2,44 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sites créatifs</title>
-<meta name="description" content="Cinq petits sites sur tout et sur rien : étirer des villages, tenir une porte, recoudre le ciel, éclairer une phrase.">
-<meta name="theme-color" content="#0B0D12">
-<style>
-  :root { color-scheme: dark; }
-  * { box-sizing: border-box; }
-  body { margin: 0; min-height: 100vh; padding: clamp(24px, 6vw, 72px); background: #0B0D12; color: #F4F1E6; font: 18px/1.5 Georgia, 'Times New Roman', serif; }
-  h1 { margin: 0 0 .2em; font-size: clamp(34px, 7vw, 72px); line-height: 1; font-weight: 400; font-style: italic; }
-  .chapo { margin: 0 0 clamp(28px, 5vw, 56px); max-width: 44ch; color: #B9B3A2; }
-  ul { margin: 0; padding: 0; list-style: none; display: grid; gap: clamp(20px, 3vw, 36px); grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); }
-  a { display: block; color: inherit; text-decoration: none; }
-  img { display: block; width: 100%; height: auto; aspect-ratio: 1200 / 630; object-fit: cover; border-radius: 10px; transition: transform .25s; }
-  a:hover img, a:focus-visible img { transform: scale(1.02) rotate(-.4deg); }
-  a:focus-visible { outline: 2px solid #FF9A1A; outline-offset: 6px; border-radius: 10px; }
-  h2 { margin: .7em 0 .1em; font-size: 26px; font-weight: 400; font-style: italic; }
-  p { margin: 0; color: #B9B3A2; }
-  footer { margin-top: clamp(36px, 6vw, 72px); font-size: 16px; color: #8C8778; }
-  footer a { display: inline; text-decoration: underline; text-underline-offset: 3px; }
-  @media (prefers-reduced-motion: reduce) { img { transition: none; } }
-</style>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Derrière la toile</title>
+<meta name="description" content="Une galerie de petits sites sur tout et sur rien, accrochés sur un mur sans fin : chaque image s'ouvre sur un vrai site.">
+<meta name="theme-color" content="#5C8BFF">
+<meta property="og:title" content="Derrière la toile">
+<meta property="og:description" content="Des petits sites sur tout et sur rien, accrochés sur un mur sans fin.">
+<meta property="og:image" content="https://2oublev.github.io/skills/partage.jpg">
+<meta property="og:url" content="https://2oublev.github.io/skills/">
+<link rel="icon" href="./icone.svg" type="image/svg+xml">
+<script>document.documentElement.classList.add('js')</script>
+  <script type="module" crossorigin src="./assets/index-C6vmGYck.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-XmAaRoCI.css">
 </head>
 <body>
-<h1>Sites créatifs</h1>
-<p class="chapo">Cinq petits sites sur tout et sur rien. Chacun tient dans un geste.</p>
-<ul>
-  <li><a href="./brestrasbourg/"><img src="./brestrasbourg/partage.jpg" alt="" width="1200" height="630"><h2>Brestrasbourg</h2><p>Tu étires le nom d'un village jusqu'au suivant, et la France devient un seul mot.</p></a></li>
-  <li><a href="./tenir-la-porte/"><img src="./tenir-la-porte/partage.jpg" alt="" width="1200" height="630"><h2>Tenir la porte</h2><p>Tu tiens la porte à quelqu'un qui est encore beaucoup trop loin.</p></a></li>
-  <li><a href="./recoudre-le-ciel/"><img src="./recoudre-le-ciel/partage.jpg" alt="" width="1200" height="630"><h2>Recoudre le ciel</h2><p>Cette nuit-là, le ciel se déchira. Il te reste une aiguille et du fil d'or.</p></a></li>
-  <li><a href="./plein-phares/"><img src="./plein-phares/partage.jpg" alt="" width="1200" height="630"><h2>Plein phares</h2><p>Tu éclaires une phrase sur des panneaux d'autoroute, et tu vois comment une IA comprend un mot.</p></a></li>
-  <li><a href="./nonpareilles/"><img src="./nonpareilles/partage.jpg" alt="" width="1200" height="630"><h2>Nonpareilles</h2><p>Tu secoues une cloche pleine de perles de sucre, et elles retombent en gâteau : comment une IA fabrique une image.</p></a></li>
-</ul>
-<footer>Faits avec un jeu de skills pour Claude.</footer>
+<div id="galerie">
+  <div id="mur" class="seulement-js" aria-hidden="true"></div>
+  <header><h1>Derrière la toile</h1><span class="boutons"><button id="tout" type="button">Tout voir</button><button id="son" type="button">Activer le son</button></span></header>
+  <main id="scene">
+<a class="oeuvre" id="o-brestrasbourg" data-id="brestrasbourg" data-pose="3.5" data-cadrage="16" data-largeurs="25,151" data-fond="#5C8BFF" data-encre="#111111" href="./brestrasbourg/" style="--fond:#5C8BFF;--encre:#111111;--police:'Roboto Flex Variable';--graisse:900;--pente:normal" draggable="false">
+<b class="mot" aria-label="Brestrasbourg">BRESTRASBOURG</b><span class="vue"><img src="./films/brestrasbourg.jpg" alt="" width="1280" height="800" draggable="false"></span>
+<span class="phrase">Tu étires le nom d'un village jusqu'au suivant, et la France devient un seul mot.</span><small class="technique">Canvas 2D, lettres élastiques tirées d'une fonte variable, 2026</small></a>
+<a class="oeuvre" id="o-tenir-la-porte" data-id="tenir-la-porte" data-pose="3" data-cadrage="52" data-largeurs="50,150" data-fond="#FFD84A" data-encre="#1B2152" href="./tenir-la-porte/" style="--fond:#FFD84A;--encre:#1B2152;--police:'Anybody Variable';--graisse:850;--pente:normal" draggable="false">
+<b class="mot" aria-label="Tenir la porte">TENIR LA PORTE</b><span class="vue"><img src="./films/tenir-la-porte-petit.jpg" alt="" width="1280" height="800" draggable="false"></span>
+<span class="phrase">Tu tiens la porte à quelqu'un qui est encore beaucoup trop loin.</span><small class="technique">Canvas 2D, son synthétisé, 2026</small></a>
+<a class="oeuvre" id="o-recoudre-le-ciel" data-id="recoudre-le-ciel" data-pose="3" data-cadrage="40" data-largeurs="" data-fond="#EDE3CD" data-encre="#17130F" href="./recoudre-le-ciel/" style="--fond:#EDE3CD;--encre:#17130F;--police:'IM Fell Great Primer';--graisse:400;--pente:italic" draggable="false">
+<b class="mot" aria-label="Recoudre le ciel">Recoudre le ciel</b><span class="vue"><img src="./films/recoudre-le-ciel-petit.jpg" alt="" width="1280" height="800" draggable="false"></span>
+<span class="phrase">Cette nuit-là, le ciel se déchira. Il te reste une aiguille et du fil d'or.</span><small class="technique">Three.js, gravure calculée dans un shader, 2026</small></a>
+<a class="oeuvre" id="o-plein-phares" data-id="plein-phares" data-pose="3" data-cadrage="48" data-largeurs="" data-fond="#0B0E16" data-encre="#FF9A1A" href="./plein-phares/" style="--fond:#0B0E16;--encre:#FF9A1A;--police:'Doto';--graisse:900;--pente:normal" draggable="false">
+<b class="mot" aria-label="Plein phares">PLEIN PHARES</b><span class="vue"><img src="./films/plein-phares-petit.jpg" alt="" width="1280" height="800" draggable="false"></span>
+<span class="phrase">Tu éclaires une phrase sur des panneaux d'autoroute, et tu vois comment une IA comprend un mot.</span><small class="technique">Three.js, vraies réponses du modèle CamemBERT, 2026</small></a>
+<a class="oeuvre" id="o-nonpareilles" data-id="nonpareilles" data-pose="3" data-cadrage="46" data-largeurs="" data-fond="#4A2039" data-encre="#F3C9CF" href="./nonpareilles/" style="--fond:#4A2039;--encre:#F3C9CF;--police:'Bodoni Moda';--graisse:500;--pente:italic" draggable="false">
+<b class="mot" aria-label="Nonpareilles">Nonpareilles</b><span class="vue"><img src="./films/nonpareilles-petit.jpg" alt="" width="1280" height="800" draggable="false" decoding="async"></span>
+<span class="phrase">Tu secoues une cloche pleine de perles de sucre, et elles retombent en gâteau : comment une IA fabrique une image.</span><small class="technique">Three.js, un petit modèle de diffusion dans des shaders, 2026</small></a>
+  </main>
+  <p id="aide" class="seulement-js"><span class="souris">Tire le mur dans tous les sens, clique une image pour entrer. Au clavier : flèches et Entrée.</span><span class="doigt">Tire le mur, touche une image pour entrer.</span></p>
+</div>
+<div id="envol" aria-hidden="true"></div>
+<div id="oeuvre"></div>
+<button id="retour" type="button" hidden>Revenir au mur</button>
 </body>
 </html>
